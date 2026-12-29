@@ -1,5 +1,8 @@
 # ClipCraft Studio
-**Turn long videos into short stories.**
+
+![ClipCraft Studio product identity](clipcraft-studio.png)
+
+**Long videos. Short stories.**
 
 A local-first, Python-powered workspace for extracting short, captioned highlights from authorized long-form video. No subscription, cloud account, upload integration, or API key is required.
 
