@@ -77,3 +77,7 @@ The offline test suite uses a synthetic moving test pattern and generated pink-n
 - faster-whisper, NumPy, yt-dlp, CTranslate2, SentencePiece, OpenCV
 
 Review each dependency's license before redistribution. No third-party model binaries or FFmpeg executables are bundled. A project license has not yet been selected.
+
+## Permission to use
+
+The project owner permits use of ClipCraft Studio. Permissions to modify or redistribute it are not specified.
