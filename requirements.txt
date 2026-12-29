@@ -1,0 +1,6 @@
+faster-whisper>=1.1
+numpy>=1.26
+yt-dlp[default]
+sentencepiece>=0.2
+ctranslate2>=4.4
+opencv-python-headless>=4.9
